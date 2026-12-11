@@ -2,6 +2,9 @@
 using namespace std;
 
 int main() {
-    cout << "Hello, World!";
+    int number;
+    cin >> number;
+    
+    cout << number;
     return 0;
 }
